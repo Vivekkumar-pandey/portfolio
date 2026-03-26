@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vivek Kumar — Java Full Stack Developer</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Syne:wght@400;600;700;800&display=swap"
+    rel="stylesheet" />
+ <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <canvas id="matrix-canvas"></canvas>
+  <div class="cursor-glow" id="glow"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="nav-logo">VK<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#experience">experience</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+    <a href="mailto:vpandey442003@gmail.com" class="nav-cta">HIRE ME</a>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-tag fade-in">JAVA FULL STACK DEVELOPER</div>
+      <h1 class="hero-name fade-in">
+        <div class="line1">Vivek</div>
+        <div class="line2">Kumar</div>
+      </h1>
+      <p class="hero-sub fade-in">
+        Java Developer @ <span class="highlight">Appwars Technologies</span> · Noida.<br />
+        Building real-world apps with <span class="highlight">Java, JSP, Servlets & MySQL</span>.<br />
+        Freelance web developer at Web Orbit Solution. NCC C Certificate holder.
+      </p>
+      <div class="hero-btns fade-in">
+        <a href="#projects" class="btn-primary">VIEW PROJECTS</a>
+        <a href="#contact" class="btn-outline">GET IN TOUCH</a>
+      </div>
+      <div class="hero-stats fade-in">
+        <div>
+          <div class="stat-num">6+</div>
+          <div class="stat-label">LIVE PROJECTS</div>
+        </div>
+        <div>
+          <div class="stat-num">1+</div>
+          <div class="stat-label">YRS TEACHING</div>
+        </div>
+        <div>
+          <div class="stat-num">1</div>
+          <div class="stat-label">CLIENT SITE</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating code card -->
+    <div class="hero-code">
+      <div class="code-header">
+        <div class="dot r"></div>
+        <div class="dot y"></div>
+        <div class="dot g"></div>
+        <span class="code-filename">VivekKumar.java</span>
+      </div>
+      <div class="code-body">
+        <div><span class="line-num">1</span><span class="c-cm">// Java Developer & Trainer</span></div>
+        <div><span class="line-num">2</span><span class="c-kw">public class </span><span
+            class="c-cls">VivekKumar</span><span class="c-op"> {</span></div>
+        <div><span class="line-num">3</span></div>
+        <div><span class="line-num">4</span>&nbsp;&nbsp;<span class="c-kw">String</span> <span class="c-var">role</span>
+          = <span class="c-str">"Java Developer"</span>;</div>
+        <div><span class="line-num">5</span>&nbsp;&nbsp;<span class="c-kw">String</span> <span
+            class="c-var">company</span> = <span class="c-str">"Appwars Tech"</span>;</div>
+        <div><span class="line-num">6</span>&nbsp;&nbsp;<span class="c-kw">String</span> <span
+            class="c-var">location</span> = <span class="c-str">"Noida, UP"</span>;</div>
+        <div><span class="line-num">7</span></div>
+        <div><span class="line-num">8</span>&nbsp;&nbsp;<span class="c-kw">String</span>[] <span
+            class="c-var">stack</span> = {</div>
+        <div><span class="line-num">9</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-str">"Java"</span>, <span
+            class="c-str">"JSP"</span>, <span class="c-str">"Servlets"</span>,</div>
+        <div><span class="line-num">10</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-str">"JDBC"</span>, <span
+            class="c-str">"MySQL"</span>, <span class="c-str">"JS"</span></div>
+        <div><span class="line-num">11</span>&nbsp;&nbsp;};</div>
+        <div><span class="line-num">12</span></div>
+        <div><span class="line-num">13</span>&nbsp;&nbsp;<span class="c-mn">@Override</span></div>
+        <div><span class="line-num">14</span>&nbsp;&nbsp;<span class="c-kw">String</span> <span
+            class="c-cls">toString</span>() {</div>
+        <div><span class="line-num">15</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="c-kw">return </span><span
+            class="c-str">"Shipping code daily"</span>;</div>
+        <div><span class="line-num">16</span>&nbsp;&nbsp;}</div>
+        <div><span class="line-num">17</span><span class="c-op">}</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-tag">// 01 — ABOUT</div>
+    <h2 class="section-title">Who I <span>Am</span></h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a <strong>Java Full Stack Developer</strong> and active <strong>Java Developer</strong> at Appwars
+          Technologies in Noida. I love building things that work — from backend Java logic to clean, responsive
+          frontends.</p>
+        <p>I completed my <strong>B.Tech in Computer Engineering</strong> from IK Gujral Punjab Technical University and
+          trained intensively at <strong>JSpiders Noida</strong>, covering the full Java web stack.</p>
+        <p>Beyond code, I've delivered a <strong>live production website</strong> for a real local business, and I
+          actively use AI tools alongside my own skills to build faster and smarter.</p>
+        <div class="about-highlights">
+          <div class="highlight-item"><strong>Java Developer</strong> — Teaching OOPs, JDBC, JSP, Servlets & MySQL</div>
+          <div class="highlight-item"><strong>Freelancer</strong> — Delivered acservicebysandeep.com</div>
+          <div class="highlight-item"><strong>Builder</strong> — 6+ live deployed projects on Vercel</div>
+          <div class="highlight-item"><strong>Learner</strong> — Currently exploring Spring Boot & React</div>
+        </div>
+        <div class="ncc-badge">🎖️ NCC Cadet — A, B & C Certificate Holder · Sharp Shooter</div>
+      </div>
+      <div class="about-card">
+        <div class="about-card-header">
+          <div class="dot r"></div>
+          <div class="dot y"></div>
+          <div class="dot g"></div>
+          <span
+            style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-left:8px">profile.java</span>
+        </div>
+        <div class="about-card-body">
+          <div><span class="c-cm">/**</span></div>
+          <div><span class="c-cm">&nbsp;* @author Vivek Kumar</span></div>
+          <div><span class="c-cm">&nbsp;* @location Noida, UP, India</span></div>
+          <div><span class="c-cm">&nbsp;*/</span></div>
+          <div>&nbsp;</div>
+          <div><span class="c-kw">String</span> <span class="c-var">email</span> =</div>
+          <div>&nbsp;&nbsp;<span class="c-str" style="color:var(--java)">"vpandey442003@gmail.com"</span>;</div>
+          <div>&nbsp;</div>
+          <div><span class="c-kw">String</span> <span class="c-var">education</span> =</div>
+          <div>&nbsp;&nbsp;<span class="c-str">"B.Tech CSE — 74.1%"</span>;</div>
+          <div>&nbsp;</div>
+          <div><span class="c-kw">boolean</span> <span class="c-var">openToWork</span> = <span class="c-mn">true</span>;
+          </div>
+          <div>&nbsp;</div>
+          <div><span class="c-kw">String</span>[] <span class="c-var">languages</span> = {</div>
+          <div>&nbsp;&nbsp;<span class="c-str">"Hindi"</span>, <span class="c-str">"English"</span></div>
+          <div>};</div>
+          <div>&nbsp;</div>
+          <div><span class="c-kw">String</span>[] <span class="c-var">learning</span> = {</div>
+          <div>&nbsp;&nbsp;<span class="c-str">"Spring Boot"</span>,</div>
+          <div>&nbsp;&nbsp;<span class="c-str">"React.js"</span>,</div>
+          <div>&nbsp;&nbsp;<span class="c-str">"Microservices"</span></div>
+          <div>};</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-tag">// 02 — SKILLS</div>
+    <h2 class="section-title">Tech <span>Stack</span></h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <div class="skill-group-title">☕ JAVA BACKEND</div>
+        <div class="skill-badges">
+          <span class="badge java">Java</span>
+          <span class="badge java">Core Java</span>
+          <span class="badge java">OOPs</span>
+          <span class="badge java">JDBC</span>
+          <span class="badge java">JSP</span>
+          <span class="badge java">Servlets</span>
+          <span class="badge java">Hibernate</span>
+          <span class="badge java">JPA</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">🌐 FRONTEND</div>
+        <div class="skill-badges">
+          <span class="badge frontend">HTML5</span>
+          <span class="badge frontend">CSS3</span>
+          <span class="badge frontend">JavaScript</span>
+          <span class="badge frontend">Bootstrap</span>
+          <span class="badge frontend">REST API</span>
+          <span class="badge frontend">Fetch API</span>
+          <span class="badge frontend">Web Speech API</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">🗄️ DATABASE</div>
+        <div class="skill-badges">
+          <span class="badge db">MySQL</span>
+          <span class="badge db">SQL</span>
+          <span class="badge db">JDBC Queries</span>
+          <span class="badge db">Database Design</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">🔧 TOOLS & DEVOPS</div>
+        <div class="skill-badges">
+          <span class="badge tool">Git</span>
+          <span class="badge tool">GitHub</span>
+          <span class="badge tool">Vercel</span>
+          <span class="badge tool">Eclipse IDE</span>
+          <span class="badge tool">Tomcat</span>
+          <span class="badge tool">VS Code</span>
+          <span class="badge tool">Antigravity</span>
+          <span class="badge tool">AI-assisted Dev</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">📚 LEARNING NOW</div>
+        <div class="skill-badges">
+          <span class="badge learning">Spring Boot</span>
+          <span class="badge learning">React.js</span>
+          <span class="badge learning">Microservices</span>
+          <span class="badge learning">REST APIs</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">🎯 CORE CONCEPTS</div>
+        <div class="skill-badges">
+          <span class="badge java">OOP Principles</span>
+          <span class="badge frontend">DOM Manipulation</span>
+          <span class="badge tool">MVC Pattern</span>
+          <span class="badge db">CRUD Operations</span>
+          <span class="badge tool">Responsive Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-tag">// 03 — PROJECTS</div>
+    <h2 class="section-title">What I've <span>Built</span></h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <span class="project-badge client">● LIVE CLIENT PROJECT</span>
+        <h3 class="project-title">AC Service Business Site</h3>
+        <p class="project-desc">Production landing page delivered to a real Noida-based AC repair shop. Features
+          WhatsApp CTA, service listings, area coverage map (42 localities), FAQ, Google Reviews integration & callback
+          form.</p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span
+            class="tech-tag">JavaScript</span><span class="tech-tag">AI-assisted Dev</span><span
+            class="tech-tag">Vercel</span>
+        </div>
+        <div class="project-links">
+          <a href="https://www.acservicebysandeep.com/" target="_blank" class="project-link">↗ Live Site</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <span class="project-badge fullstack">☕ JAVA FULL STACK</span>
+        <h3 class="project-title">E-Book Management System</h3>
+        <p class="project-desc">Full-stack book buying/selling platform with admin panel, user authentication, cart
+          system, and complete CRUD. Built with Java MVC architecture using JSP & Servlets frontend and MySQL backend.
+        </p>
+        <div class="project-tech">
+          <span class="tech-tag">Java</span><span class="tech-tag">JSP</span><span class="tech-tag">Servlets</span><span
+            class="tech-tag">JDBC</span><span class="tech-tag">MySQL</span><span class="tech-tag">Bootstrap</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Vivekkumar-pandey" target="_blank" class="project-link">↗ GitHub</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <span class="project-badge frontend">🌐 JAVASCRIPT</span>
+        <h3 class="project-title">Weather App</h3>
+        <p class="project-desc">Real-time weather dashboard that fetches live data for any city worldwide using
+          OpenWeatherMap REST API. Dynamic UI with weather icons, temperature, humidity & wind speed.</p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span
+            class="tech-tag">JavaScript</span><span class="tech-tag">REST API</span><span class="tech-tag">JSON</span>
+        </div>
+        <div class="project-links">
+          <a href="https://weatherapp-psi-indol.vercel.app/" target="_blank" class="project-link">↗ Live Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <span class="project-badge frontend">🎮 GAME</span>
+        <h3 class="project-title">Tic-Tac-Toe with AI</h3>
+        <p class="project-desc">Interactive browser game featuring an AI opponent with level-wise difficulty
+          progression. Includes game analytics, level-up features and smart AI logic to challenge the player.</p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span
+            class="tech-tag">JavaScript</span><span class="tech-tag">Game Logic</span><span class="tech-tag">AI</span>
+        </div>
+        <div class="project-links">
+          <a href="https://tic-tac-toe-jet-gamma-51.vercel.app/" target="_blank" class="project-link">↗ Live Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <span class="project-badge frontend">🎤 WEB API</span>
+        <h3 class="project-title">Voice / Speech-to-Text App</h3>
+        <p class="project-desc">Real-time browser application that converts speech to text using the Web Speech API.
+          Clean, responsive UI with one-click activation and live transcription display.</p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span
+            class="tech-tag">JavaScript</span><span class="tech-tag">Web Speech API</span>
+        </div>
+        <div class="project-links">
+          <a href="https://voice-assistance-peach-eight.vercel.app/" target="_blank" class="project-link">↗ Live
+            Demo</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <span class="project-badge frontend">🎲 GAME</span>
+        <h3 class="project-title">Tombola Number Caller</h3>
+        <p class="project-desc">Digital Tombola/Bingo number caller with sequential number tracking, previous number
+          history display, and full reset functionality. Responsive design for group play.</p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a href="https://tombolagame.vercel.app/" target="_blank" class="project-link">↗ Live Demo</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-tag">// 04 — EXPERIENCE</div>
+    <h2 class="section-title">My <span>Journey</span></h2>
+    <div class="exp-timeline">
+      <div class="exp-item">
+        <div class="exp-period">FEB 2025 — PRESENT</div>
+        <div class="exp-role">Java Trainer</div>
+        <div class="exp-company">Appwars Technologies Pvt. Ltd. · Noida, UP</div>
+        <ul class="exp-points">
+          <li>Conducting Core Java training sessions for batches of students</li>
+          <li>Delivering modules in OOPs, JDBC, JSP, Servlets and MySQL</li>
+          <li>Guiding students through real-time project development</li>
+          <li>Mentoring students for technical interviews and placements</li>
+        </ul>
+      </div>
+      <div class="exp-item">
+        <div class="exp-period">2022 — 2023</div>
+        <div class="exp-role">Freelance Web Developer</div>
+        <div class="exp-company">Self-employed · Remote</div>
+        <ul class="exp-points">
+          <li>Delivered a full production landing page for a real Noida business</li>
+          <li>Managed end-to-end delivery: design → development → deployment</li>
+          <li>Used AI-assisted development workflow (Claude, Gemini, ChatGPT)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cert-grid">
+      <div class="cert-card">
+        <div class="cert-icon">☕</div>
+        <div class="cert-name">Java Full Stack Development</div>
+        <div class="cert-issuer">JSpiders, Noida</div>
+        <div class="cert-year">Jan 2024 – Dec 2024</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🌐</div>
+        <div class="cert-name">Web Development</div>
+        <div class="cert-issuer">Certification Program</div>
+        <div class="cert-year">Aug 2022 – Sep 2022</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">⚡</div>
+        <div class="cert-name">Core Java & Aptitude</div>
+        <div class="cert-issuer">Training Program</div>
+        <div class="cert-year">Jun 2022 – Jul 2022</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-tag" style="text-align:center">// 05 — CONTACT</div>
+    <h2 class="section-title" style="text-align:center">Let's <span>Connect</span></h2>
+    <div class="contact-inner">
+      <p>Open to full-time Java developer roles, freelance projects, and collaboration opportunities. Based in Noida —
+        available to work on-site or remotely.</p>
+      <div class="contact-links">
+        <a href="mailto:vpandey442003@gmail.com" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-10 6L2 7" />
+          </svg>
+          vpandey442003@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/vivek-kumar-8b813b218/" target="_blank" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+          LinkedIn
+        </a>
+        <a href="https://github.com/Vivekkumar-pandey" target="_blank" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg>
+          GitHub
+        </a>
+        <a href="https://www.acservicebysandeep.com/" target="_blank" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <path
+              d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+          Client Site
+        </a>
+      </div>
+      <a href="mailto:vpandey442003@gmail.com" class="btn-primary" style="display:inline-block">SEND ME AN EMAIL</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>Vivek Kumar</span>
+    <span>Built with <span>♥</span> & Java energy · 2025</span>
+    <span>Noida, UP 🇮🇳</span>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
