@@ -4,11 +4,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vivek Kumar — Java Full Stack Developer</title>
+  <title>Vivek Kumar — Java Full Stack Developer | Portfolio</title>
+
+  <!-- SEO -->
+  <meta name="description"
+    content="Portfolio of Vivek Kumar — Java Full Stack Developer at Appwars Technologies, Noida. Skilled in Java, JSP, Servlets, JDBC, MySQL, JavaScript. Open to opportunities." />
+  <meta name="keywords"
+    content="Vivek Kumar, Java Developer, Full Stack Developer, Portfolio, JSP, Servlets, JDBC, MySQL, Noida, India" />
+  <meta name="author" content="Vivek Kumar" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Vivek Kumar — Java Full Stack Developer" />
+  <meta property="og:description"
+    content="Java Full Stack Developer building real-world apps with Java, JSP, Servlets & MySQL. Open to full-time roles and freelance projects." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vivek-kumar.dev" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;600;700&family=Syne:wght@400;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
- <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css" />
 </head>
 
 <body>
@@ -16,18 +34,42 @@
   <canvas id="matrix-canvas"></canvas>
   <div class="cursor-glow" id="glow"></div>
 
+  <!-- LOADER -->
+  <div class="page-loader" id="page-loader">
+    <div class="loader-code">VK<span>.</span></div>
+  </div>
+
   <!-- NAV -->
-  <nav>
+  <nav id="navbar">
     <a href="#hero" class="nav-logo">VK<span>.</span></a>
-    <ul class="nav-links">
+    <ul class="nav-links" id="nav-links">
       <li><a href="#about">about</a></li>
       <li><a href="#skills">skills</a></li>
       <li><a href="#projects">projects</a></li>
       <li><a href="#experience">experience</a></li>
       <li><a href="#contact">contact</a></li>
     </ul>
-    <a href="mailto:vpandey442003@gmail.com" class="nav-cta">HIRE ME</a>
+    <div class="nav-right">
+      <a href="#contact" class="nav-cta">HIRE ME</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
   </nav>
+
+  <!-- MOBILE NAV OVERLAY -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <ul class="mobile-nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#experience">experience</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+    <a href="#contact" class="btn-primary mobile-hire-btn">GET IN TOUCH</a>
+  </div>
 
   <!-- HERO -->
   <section id="hero">
@@ -37,6 +79,10 @@
         <div class="line1">Vivek</div>
         <div class="line2">Kumar</div>
       </h1>
+      <div class="hero-typed fade-in">
+        <span class="typed-prefix">Based in <span class="highlight">Noida, UP</span> · </span>
+        <span id="typed-text"></span><span class="typed-cursor">|</span>
+      </div>
       <p class="hero-sub fade-in">
         Java Developer @ <span class="highlight">Appwars Technologies</span> · Noida.<br />
         Building real-world apps with <span class="highlight">Java, JSP, Servlets & MySQL</span>.<br />
@@ -48,15 +94,15 @@
       </div>
       <div class="hero-stats fade-in">
         <div>
-          <div class="stat-num">6+</div>
+          <div class="stat-num" data-count="6">0</div>
           <div class="stat-label">LIVE PROJECTS</div>
         </div>
         <div>
-          <div class="stat-num">1+</div>
-          <div class="stat-label">YRS TEACHING</div>
+          <div class="stat-num" data-count="1">0</div>
+          <div class="stat-label">YRS EXPERIENCE</div>
         </div>
         <div>
-          <div class="stat-num">1</div>
+          <div class="stat-num" data-count="1">0</div>
           <div class="stat-label">CLIENT SITE</div>
         </div>
       </div>
@@ -127,8 +173,7 @@
           <div class="dot r"></div>
           <div class="dot y"></div>
           <div class="dot g"></div>
-          <span
-            style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-left:8px">profile.java</span>
+          <span class="code-filename">profile.java</span>
         </div>
         <div class="about-card-body">
           <div><span class="c-cm">/**</span></div>
@@ -251,7 +296,14 @@
             class="tech-tag">Vercel</span>
         </div>
         <div class="project-links">
-          <a href="https://www.acservicebysandeep.com/" target="_blank" class="project-link">↗ Live Site</a>
+          <a href="https://www.acservicebysandeep.com/" target="_blank" class="project-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            Live Site
+          </a>
         </div>
       </div>
 
@@ -266,12 +318,19 @@
             class="tech-tag">JDBC</span><span class="tech-tag">MySQL</span><span class="tech-tag">Bootstrap</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/Vivekkumar-pandey" target="_blank" class="project-link">↗ GitHub</a>
+          <a href="https://github.com/Vivekkumar-pandey" target="_blank" class="project-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            GitHub
+          </a>
         </div>
       </div>
 
       <div class="project-card">
-        <span class="project-badge frontend">🌐 JAVASCRIPT</span>
+        <span class="project-badge frontend-badge">🌐 JAVASCRIPT</span>
         <h3 class="project-title">Weather App</h3>
         <p class="project-desc">Real-time weather dashboard that fetches live data for any city worldwide using
           OpenWeatherMap REST API. Dynamic UI with weather icons, temperature, humidity & wind speed.</p>
@@ -280,12 +339,19 @@
             class="tech-tag">JavaScript</span><span class="tech-tag">REST API</span><span class="tech-tag">JSON</span>
         </div>
         <div class="project-links">
-          <a href="https://weatherapp-psi-indol.vercel.app/" target="_blank" class="project-link">↗ Live Demo</a>
+          <a href="https://weatherapp-psi-indol.vercel.app/" target="_blank" class="project-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            Live Demo
+          </a>
         </div>
       </div>
 
       <div class="project-card">
-        <span class="project-badge frontend">🎮 GAME</span>
+        <span class="project-badge frontend-badge">🎮 GAME</span>
         <h3 class="project-title">Tic-Tac-Toe with AI</h3>
         <p class="project-desc">Interactive browser game featuring an AI opponent with level-wise difficulty
           progression. Includes game analytics, level-up features and smart AI logic to challenge the player.</p>
@@ -294,12 +360,19 @@
             class="tech-tag">JavaScript</span><span class="tech-tag">Game Logic</span><span class="tech-tag">AI</span>
         </div>
         <div class="project-links">
-          <a href="https://tic-tac-toe-jet-gamma-51.vercel.app/" target="_blank" class="project-link">↗ Live Demo</a>
+          <a href="https://tic-tac-toe-jet-gamma-51.vercel.app/" target="_blank" class="project-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            Live Demo
+          </a>
         </div>
       </div>
 
       <div class="project-card">
-        <span class="project-badge frontend">🎤 WEB API</span>
+        <span class="project-badge frontend-badge">🎤 WEB API</span>
         <h3 class="project-title">Voice / Speech-to-Text App</h3>
         <p class="project-desc">Real-time browser application that converts speech to text using the Web Speech API.
           Clean, responsive UI with one-click activation and live transcription display.</p>
@@ -308,13 +381,19 @@
             class="tech-tag">JavaScript</span><span class="tech-tag">Web Speech API</span>
         </div>
         <div class="project-links">
-          <a href="https://voice-assistance-peach-eight.vercel.app/" target="_blank" class="project-link">↗ Live
-            Demo</a>
+          <a href="https://voice-assistance-peach-eight.vercel.app/" target="_blank" class="project-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            Live Demo
+          </a>
         </div>
       </div>
 
       <div class="project-card">
-        <span class="project-badge frontend">🎲 GAME</span>
+        <span class="project-badge frontend-badge">🎲 GAME</span>
         <h3 class="project-title">Tombola Number Caller</h3>
         <p class="project-desc">Digital Tombola/Bingo number caller with sequential number tracking, previous number
           history display, and full reset functionality. Responsive design for group play.</p>
@@ -322,7 +401,14 @@
           <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span>
         </div>
         <div class="project-links">
-          <a href="https://tombolagame.vercel.app/" target="_blank" class="project-link">↗ Live Demo</a>
+          <a href="https://tombolagame.vercel.app/" target="_blank" class="project-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+              <polyline points="15 3 21 3 21 9" />
+              <line x1="10" y1="14" x2="21" y2="3" />
+            </svg>
+            Live Demo
+          </a>
         </div>
       </div>
 
@@ -383,50 +469,139 @@
   <section id="contact">
     <div class="section-tag" style="text-align:center">// 05 — CONTACT</div>
     <h2 class="section-title" style="text-align:center">Let's <span>Connect</span></h2>
-    <div class="contact-inner">
-      <p>Open to full-time Java developer roles, freelance projects, and collaboration opportunities. Based in Noida —
-        available to work on-site or remotely.</p>
-      <div class="contact-links">
-        <a href="mailto:vpandey442003@gmail.com" class="contact-link">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <rect x="2" y="4" width="20" height="16" rx="2" />
-            <path d="m22 7-10 6L2 7" />
-          </svg>
-          vpandey442003@gmail.com
-        </a>
-        <a href="https://www.linkedin.com/in/vivek-kumar-8b813b218/" target="_blank" class="contact-link">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-            <rect x="2" y="9" width="4" height="12" />
-            <circle cx="4" cy="4" r="2" />
-          </svg>
-          LinkedIn
-        </a>
-        <a href="https://github.com/Vivekkumar-pandey" target="_blank" class="contact-link">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path
-              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-          </svg>
-          GitHub
-        </a>
-        <a href="https://www.acservicebysandeep.com/" target="_blank" class="contact-link">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="10" />
-            <path
-              d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-          </svg>
-          Client Site
-        </a>
+
+    <div class="contact-grid">
+      <!-- Contact Info Side -->
+      <div class="contact-info">
+        <p class="contact-desc">Open to full-time Java developer roles, freelance projects, and collaboration
+          opportunities. Based in India — available to work on-site or remotely.</p>
+
+        <div class="contact-cards">
+          <a href="mailto:vpandey442003@gmail.com" class="contact-card">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-10 6L2 7" />
+              </svg>
+            </div>
+            <div>
+              <div class="contact-card-label">Email</div>
+              <div class="contact-card-value">vpandey442003@gmail.com</div>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/vivek-kumar-8b813b218/" target="_blank" class="contact-card">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </div>
+            <div>
+              <div class="contact-card-label">LinkedIn</div>
+              <div class="contact-card-value">vivek-kumar</div>
+            </div>
+          </a>
+
+          <a href="https://github.com/Vivekkumar-pandey" target="_blank" class="contact-card">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+            </div>
+            <div>
+              <div class="contact-card-label">GitHub</div>
+              <div class="contact-card-value">Vivekkumar-pandey</div>
+            </div>
+          </a>
+
+          <a href="https://www.acservicebysandeep.com/" target="_blank" class="contact-card">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path
+                  d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </div>
+            <div>
+              <div class="contact-card-label">Client Site</div>
+              <div class="contact-card-value">acservicebysandeep.com</div>
+            </div>
+          </a>
+        </div>
       </div>
-      <a href="mailto:vpandey442003@gmail.com" class="btn-primary" style="display:inline-block">SEND ME AN EMAIL</a>
+
+      <!-- Contact Form Side -->
+      <div class="contact-form-wrapper">
+        <div class="form-header">
+          <div class="dot r"></div>
+          <div class="dot y"></div>
+          <div class="dot g"></div>
+          <span class="code-filename">sendMessage.java</span>
+        </div>
+        <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <!-- Replace YOUR_ACCESS_KEY with your Web3Forms key -->
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY" />
+          <input type="hidden" name="subject" value="Portfolio Contact — New Message" />
+          <input type="hidden" name="from_name" value="Portfolio Website" />
+
+          <div class="form-group">
+            <label for="name">// your name</label>
+            <input type="text" id="name" name="name" placeholder="Enter Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">// your email</label>
+            <input type="email" id="email" name="email" placeholder="Enter Your Email" required />
+          </div>
+          <div class="form-group">
+            <label for="message">// your message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Enter Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit" id="form-submit">
+            <span class="btn-text">SEND MESSAGE</span>
+            <span class="btn-loading" style="display:none">SENDING...</span>
+          </button>
+        </form>
+        <!-- Toast -->
+        <div class="form-toast" id="form-toast"></div>
+      </div>
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer>
-    <span>Vivek Kumar</span>
-    <span>Built with <span>♥</span> & Java energy · 2025</span>
-    <span>Noida, UP 🇮🇳</span>
+    <div class="footer-inner">
+      <div class="footer-left">
+        <a href="#hero" class="footer-logo">VK<span>.</span></a>
+        <span class="footer-copy">© <span id="footer-year"></span> Vivek Kumar. All rights reserved.</span>
+      </div>
+      <div class="footer-center">
+        Built with <span class="footer-heart">♥</span> & Java energy
+      </div>
+      <div class="footer-socials">
+        <a href="mailto:vpandey442003@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-10 6L2 7" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/vivek-kumar-8b813b218/" target="_blank" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+            <rect x="2" y="9" width="4" height="12" />
+            <circle cx="4" cy="4" r="2" />
+          </svg>
+        </a>
+        <a href="https://github.com/Vivekkumar-pandey" target="_blank" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+          </svg>
+        </a>
+      </div>
+    </div>
   </footer>
 
   <script src="./script.js"></script>
